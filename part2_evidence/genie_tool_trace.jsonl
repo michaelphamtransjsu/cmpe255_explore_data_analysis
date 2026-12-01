@@ -1,0 +1,5 @@
+{"step": 3, "operation": "profile", "arguments": {}, "output": "Overview and 9 field profiles"}
+{"step": 4, "operation": "missingness", "arguments": {}, "output": "Null counts, date coverage, and 21 unlisted dates"}
+{"step": 5, "operation": "consistency_checks", "arguments": {}, "output": "6 checks"}
+{"step": 6, "operation": "group_sales", "arguments": {"by": "product_category", "grain": null}, "output": "3 grouped rows"}
+{"step": 7, "operation": "plot_sales", "arguments": {"by": "date", "grain": "month", "measure": "recorded_sales"}, "output": "Chart from 13 groups"}

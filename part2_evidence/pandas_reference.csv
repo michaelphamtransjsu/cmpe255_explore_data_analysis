@@ -1,0 +1,22 @@
+metric,pandas_value,scope
+transactions,1000,All rows in the transaction CSV
+observed_dates,345,Distinct parseable transaction dates
+calendar_days,366,Inclusive first-to-last observed date range
+missing_dates,21,Dates within that range with no recorded transaction
+observed_zero_sales_dates,0,Dates with at least one recorded transaction and a recorded total of zero
+total_sales,456000,Sum of Total Amount across all transactions
+null_cells,0,Null cells across all CSV fields
+duplicate_rows,0,Exact repeats across all CSV columns
+amount_mismatches,0,Rows where Total Amount differs from Quantity times Price per Unit
+unique_customer_ids,1000,Distinct non-null customer IDs in the CSV
+quantity_price_combinations,20,Distinct Quantity and Price per Unit pairs
+category_transactions:Beauty,307,Transaction rows for Product Category Beauty
+category_sales:Beauty,143515,Sum of Total Amount for Product Category Beauty
+category_transactions:Clothing,351,Transaction rows for Product Category Clothing
+category_sales:Clothing,155580,Sum of Total Amount for Product Category Clothing
+category_transactions:Electronics,342,Transaction rows for Product Category Electronics
+category_sales:Electronics,156905,Sum of Total Amount for Product Category Electronics
+transactions_year:2023,998,Transaction rows dated in calendar year 2023
+sales_year:2023,454470,Sum of Total Amount for transaction dates in calendar year 2023
+transactions_year:2024,2,Transaction rows dated in calendar year 2024
+sales_year:2024,1530,Sum of Total Amount for transaction dates in calendar year 2024

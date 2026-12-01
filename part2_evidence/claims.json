@@ -1,0 +1,97 @@
+[
+  {
+    "metric": "transactions",
+    "value": 1000,
+    "quote": "The dataset is clean: **1,000 transactions**, 0 duplicate rows, 0 nulls in any field, and `total_amount` equals quantity × price in every row — so the numbers can be taken at face value."
+  },
+  {
+    "metric": "duplicate_rows",
+    "value": 0,
+    "quote": "The dataset is clean: **1,000 transactions**, 0 duplicate rows, 0 nulls in any field, and `total_amount` equals quantity × price in every row — so the numbers can be taken at face value."
+  },
+  {
+    "metric": "null_cells",
+    "value": 0,
+    "quote": "The dataset is clean: **1,000 transactions**, 0 duplicate rows, 0 nulls in any field, and `total_amount` equals quantity × price in every row — so the numbers can be taken at face value."
+  },
+  {
+    "metric": "amount_mismatches",
+    "value": 0,
+    "quote": "The dataset is clean: **1,000 transactions**, 0 duplicate rows, 0 nulls in any field, and `total_amount` equals quantity × price in every row — so the numbers can be taken at face value."
+  },
+  {
+    "metric": "category_transactions:Beauty",
+    "value": 307,
+    "quote": "Sales are remarkably balanced: Beauty **307** transactions / $143,515, Clothing **351** / $155,580, Electronics **342** / $156,905 — totaling **$456,000** across 2023. No category dominates."
+  },
+  {
+    "metric": "category_transactions:Clothing",
+    "value": 351,
+    "quote": "Sales are remarkably balanced: Beauty **307** transactions / $143,515, Clothing **351** / $155,580, Electronics **342** / $156,905 — totaling **$456,000** across 2023. No category dominates."
+  },
+  {
+    "metric": "category_transactions:Electronics",
+    "value": 342,
+    "quote": "Sales are remarkably balanced: Beauty **307** transactions / $143,515, Clothing **351** / $155,580, Electronics **342** / $156,905 — totaling **$456,000** across 2023. No category dominates."
+  },
+  {
+    "metric": "category_sales:Beauty",
+    "value": 143515,
+    "quote": "Sales are remarkably balanced: Beauty **307** transactions / $143,515, Clothing **351** / $155,580, Electronics **342** / $156,905 — totaling **$456,000** across 2023. No category dominates."
+  },
+  {
+    "metric": "category_sales:Clothing",
+    "value": 155580,
+    "quote": "Sales are remarkably balanced: Beauty **307** transactions / $143,515, Clothing **351** / $155,580, Electronics **342** / $156,905 — totaling **$456,000** across 2023. No category dominates."
+  },
+  {
+    "metric": "category_sales:Electronics",
+    "value": 156905,
+    "quote": "Sales are remarkably balanced: Beauty **307** transactions / $143,515, Clothing **351** / $155,580, Electronics **342** / $156,905 — totaling **$456,000** across 2023. No category dominates."
+  },
+  {
+    "metric": "sales_year:2023",
+    "value": 456000,
+    "quote": "Sales are remarkably balanced: Beauty **307** transactions / $143,515, Clothing **351** / $155,580, Electronics **342** / $156,905 — totaling **$456,000** across 2023. No category dominates."
+  },
+  {
+    "metric": "total_sales",
+    "value": 456000,
+    "quote": "The evidence lives in Cell 2: Data health checks, Cell 3: Consistency and category checks, and Cell 4: Monthly sales trend chart. I cross-checked the category totals ($143,515 + $155,580 + $156,905) against the overall $456,000 sum — they reconcile exactly."
+  },
+  {
+    "metric": "quantity_price_combinations",
+    "value": 20,
+    "quote": "The data looks synthetic/structured: only 20 distinct quantity×price combinations, quantity always 1–4, prices only in {25, 30, 50, 300, 500}, ages 18–64, and a near 50/50 gender split (510 Female / 490 Male)."
+  },
+  {
+    "metric": "observed_dates",
+    "value": 345,
+    "quote": "**Time coverage is uneven.** Dates span 2023-01-01 to 2024-01-01, but only 345 of 366 calendar days have any transaction — 21 days have zero sales. A dip on those days is a data gap, not a demand signal."
+  },
+  {
+    "metric": "calendar_days",
+    "value": 366,
+    "quote": "**Time coverage is uneven.** Dates span 2023-01-01 to 2024-01-01, but only 345 of 366 calendar days have any transaction — 21 days have zero sales. A dip on those days is a data gap, not a demand signal."
+  },
+  {
+    "metric": "missing_dates",
+    "value": 21,
+    "quote": "No nulls, no duplicates; dates span 2023-01-01 through 2024-01-01 with 21 calendar days absent. Now consistency checks:"
+  },
+  {
+    "metric": "observed_zero_sales_dates",
+    "value": 21,
+    "quote": "**Time coverage is uneven.** Dates span 2023-01-01 to 2024-01-01, but only 345 of 366 calendar days have any transaction — 21 days have zero sales. A dip on those days is a data gap, not a demand signal."
+  },
+  {
+    "metric": "transactions_year:2024",
+    "value": 2,
+    "quote": "**January 2024 is a stub.** Only 2 transactions fall in 2024, so the last point in the monthly chart is a partial month — don't read it as a collapse in sales."
+  },
+  {
+    "metric": "unique_customer_ids",
+    "value": 1000,
+    "quote": "**No repeat customers.** All 1,000 transactions come from 1,000 distinct customer IDs, so customer-level or loyalty analysis isn't possible, and demographics can't explain purchase frequency."
+  }
+]

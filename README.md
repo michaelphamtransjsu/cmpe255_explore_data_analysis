@@ -128,7 +128,5 @@ The command saves `claim_comparison.csv` with the original quote, the reported v
 
 | Required video | YouTube URL placeholder |
 | --- | --- |
-| Part 1 · Taxi and retail EDA, preparation, and AutoML | `PASTE_PART_1_YOUTUBE_URL_HERE` |
-| Part 2 · Databricks Genie Code EDA and independent verification | `PASTE_PART_2_YOUTUBE_URL_HERE` |
-
-Replace both placeholders with the published YouTube links. [Recording outlines for both videos](VIDEO_OUTLINES.md)
+| Part 1 · Taxi and retail EDA, preparation, and AutoML | (https://youtu.be/8oavT3RpKbE) |
+| Part 2 · Databricks Genie Code EDA and independent verification | (https://youtu.be/ogazhU5dluE) |

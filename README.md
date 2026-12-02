@@ -83,6 +83,22 @@ Start the local Jupyter server from the assignment directory after the WSL setup
 
 Genie Code ran the analysis on December 1, 2026 against `workspace.default.retail_sales_dataset`. The export preserves the three generated analysis cells and their outputs. The run record explains the original date-table display issue and the correction in the starter. [Course slide naming the tool](https://docs.google.com/presentation/d/12V4wXjPd0ymc4tcFSsQdpeQFYdtKwzQglG81nXYEO0k/edit#slide=id.h6feac13f30564201_0_522) · [Live prompt](part2_evidence/question.txt) · [Original answer and tool excerpts](part2_evidence/genie_response.md)
 
+### Replay the analysis in Colab or Jupyter
+
+The executed replay runs the recorded Python calls against the original retail CSV and shows the profile, category totals, monthly chart, and pandas checks. Use the Databricks steps below for a live Genie Code session. [Executed replay notebook](part2_colab_replay.ipynb)
+
+In Colab, choose **File → Upload notebook** and then **Runtime → Run all**. The notebook can download the public Kaggle archive. If that fails, upload `retail_sales_dataset.csv` to the runtime and rerun. [Colab notebook import instructions](https://research.google.com/colaboratory/faq.html)
+
+To rerun in WSL, use Python 3.12 from the repository root.
+
+```bash
+cmpe255_part2_venv="$HOME/.venvs/cmpe255-part2"
+python3.12 -m venv "$cmpe255_part2_venv"
+"$cmpe255_part2_venv/bin/python" -m pip install \
+  'pandas==2.2.3' 'matplotlib==3.9.4' 'ipykernel==7.4.0' 'nbconvert==7.17.2'
+"$cmpe255_part2_venv/bin/jupyter-nbconvert" --to notebook --execute --inplace part2_colab_replay.ipynb
+```
+
 ### Run and capture the live demo
 
 1. Sign in to Databricks and use the uploaded retail table. To load it in a new workspace, open **New → Add or upload data → Create or modify a table**. Upload `data/raw/timeseries/retail_sales_dataset.csv` with the first row as the header and record the full Unity Catalog table name. [Upload a CSV as a table](https://docs.databricks.com/aws/en/ingestion/create-or-modify-table)
